@@ -195,7 +195,7 @@ An end-to-end system that turns product photos (or a short video) into scale-acc
 
 **Engineering rigor:** 150+ backend tests and 50+ frontend tests passing in CI, strict TypeScript compilation, containerized deployment.
 
-> 🔒 Private client engagement — repository not public.
+> 🔗 Public repository: [Furniture-WebAR](https://github.com/Ali-hey-0/Furniture-WebAR).
 
 ### 🌐 Web & Full-Stack
 
